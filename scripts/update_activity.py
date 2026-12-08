@@ -3,7 +3,7 @@
 
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -66,7 +66,6 @@ def recent_public_events(events):
 
 
 def render_svg(events):
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     height = 94 + max(1, len(events)) * 38
     lines = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 {height}" role="img" aria-labelledby="title description">',
@@ -76,7 +75,6 @@ def render_svg(events):
         '<rect x="1" y="1" width="958" height="100%" rx="13" fill="none" stroke="#243754" stroke-width="2"/>',
         '<circle cx="28" cy="31" r="5" fill="#35c4e8"/>',
         '<text x="44" y="36" fill="#8ea7c3" font-family="Consolas, monospace" font-size="13" letter-spacing="1.5">LIVE SIGNAL / PUBLIC EVENTS</text>',
-        f'<text x="936" y="36" text-anchor="end" fill="#607895" font-family="Consolas, monospace" font-size="11">REFRESHED {escape(now)}</text>',
         '<path d="M24 52H936" stroke="#1b2b43" stroke-width="1"/>',
     ]
 

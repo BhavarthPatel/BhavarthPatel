@@ -1,21 +1,13 @@
-<p align="center">
-  <img src="./assets/pixel-agent.svg" alt="Bhavarth Patel — AI/ML Engineer and Python Backend Developer, with an original pixel-art terminal mascot" width="100%" />
-</p>
+![Bhavarth Patel — AI/ML Engineer and Python Backend Developer, with an original pixel-art terminal mascot](./assets/pixel-agent.svg)
+
+![I build things that think. AI/ML Engineer and Python Backend Developer.](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1000&color=35C4E8&center=true&vCenter=true&width=620&height=38&lines=I+build+things+that+think.;AI%2FML+Engineer+%7C+Python+Backend+Developer)
+
+[![Open the portfolio website](https://img.shields.io/badge/OPEN%20THE%20PORTFOLIO-35C4E8?style=for-the-badge&labelColor=111a2b)](https://bhavarthpatel.github.io)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=18&amp;pause=1000&amp;color=35C4E8&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=38&amp;lines=I+build+things+that+think.;AI%2FML+Engineer+%7C+Python+Backend+Developer" alt="I build things that think. AI/ML Engineer and Python Backend Developer." />
-</p>
-
-<p align="center">
-  <a href="https://bhavarthpatel.github.io">
-    <img src="https://img.shields.io/badge/OPEN%20THE%20PORTFOLIO-35C4E8?style=for-the-badge&amp;labelColor=111a2b" alt="Open the portfolio website" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,opencv,postgres&amp;perline=6&amp;theme=dark" alt="Python, FastAPI, PyTorch, TensorFlow, OpenCV, and PostgreSQL" height="48" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,postgres&amp;perline=5&amp;theme=dark" alt="Python, FastAPI, PyTorch, TensorFlow, and PostgreSQL" height="48" />
   <br />
-  <img src="https://skillicons.dev/icons?i=redis,docker,kubernetes,aws,linux,git&amp;perline=6&amp;theme=dark" alt="Redis, Docker, Kubernetes, AWS, Linux, and Git" height="48" />
+  <img src="https://skillicons.dev/icons?i=redis,docker,kubernetes,aws,linux&amp;perline=5&amp;theme=dark" alt="Redis, Docker, Kubernetes, AWS, and Linux" height="48" />
 </p>
 
 <p align="center">
@@ -28,25 +20,41 @@
 
 <table>
   <tr><td>
-    <strong><code>01</code> &nbsp; AI-POWERED INTERVIEW PLATFORM</strong>
+    <strong>🧠 &nbsp; 01 / AI-POWERED INTERVIEW PLATFORM</strong>
     <br /><br />
-    Context-aware AI interviews: RAG workflows use previous questions and candidate responses to shape follow-up questions.
+    Deterministic planning structures the interview; RAG grounds follow-ups in prior questions and answers.
     <br /><br />
-    <sub>PYTHON · FASTAPI · RAG · LLMs · POSTGRESQL</sub>
+    <sub>PYTHON · FASTAPI · RAG · POSTGRESQL</sub>
   </td></tr>
+</table>
+
+<table>
   <tr><td>
-    <strong><code>02</code> &nbsp; UNIVERSAL WEB APPLICATION FIREWALL</strong>
+    <strong>🛡️ &nbsp; 02 / UNIVERSAL WEB APPLICATION FIREWALL</strong>
     <br /><br />
-    Universal WAF engineering across request inspection, configurable enforcement, passive API discovery, access controls, and containerized deployment.
+    Request inspection, configurable enforcement, passive API discovery, and access controls.
     <br /><br />
-    <sub>FASTAPI · MODSECURITY · OWASP CRS · DOCKER · KUBERNETES · AWS</sub>
+    <sub>FASTAPI · MODSECURITY · OWASP CRS · KUBERNETES · AWS</sub>
   </td></tr>
+</table>
+
+<table>
   <tr><td>
-    <strong><code>03</code> &nbsp; SPEECH TRANSCRIPTION OPTIMIZATION</strong>
+    <strong>🎙️ &nbsp; 03 / SPEECH TRANSCRIPTION OPTIMIZATION</strong>
     <br /><br />
-    Speech transcription pipeline optimization with Faster-Whisper and CTranslate2, focusing on inference speed and GPU memory use.
+    Faster-Whisper and CTranslate2 tuning focused on inference latency and GPU memory use.
     <br /><br />
     <sub>PYTHON · FASTER-WHISPER · CTRANSLATE2</sub>
+  </td></tr>
+</table>
+
+<table>
+  <tr><td>
+    <a href="https://github.com/BhavarthPatel/NEAT-Wings-AI-Powered-Flappy-Bird-Game-"><strong>🐦 &nbsp; 04 / NEAT WINGS: AI-POWERED FLAPPY BIRD</strong></a>
+    <br /><br />
+    A Python Flappy Bird AI project built around the NEAT algorithm.
+    <br /><br />
+    <sub>PYTHON · NEAT · FLAPPY BIRD</sub>
   </td></tr>
 </table>
 
@@ -67,9 +75,7 @@ keep building_</code></pre>
 
 ## / live signal
 
-<p align="center">
-  <img src="./assets/activity.svg" alt="Recent public GitHub activity, refreshed every six hours by GitHub Actions" width="100%" />
-</p>
+![Recent public GitHub activity, refreshed every six hours by GitHub Actions](./assets/activity.svg)
 
 <p align="center">
   <sub>Real public events only · GitHub's contribution calendar is just below this profile README.</sub>
